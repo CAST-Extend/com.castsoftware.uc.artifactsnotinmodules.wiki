@@ -7,7 +7,7 @@ So we use the translation table in central and only focus on last snapshot and r
 
 Report columns:
 
-local.object_id
-local.object_name
-local.object_fullname
-local.object_file_path
+* local.object_id
+* local.object_name
+* local.object_fullname
+* local.object_file_path
