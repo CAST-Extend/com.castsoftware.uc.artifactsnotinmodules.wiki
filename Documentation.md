@@ -20,3 +20,4 @@ select * from cdt_objects where object_id in (
 select site_object_id   
             from dss_translation_table 
             where object_id in  (select object_id from dss_object_info where snapshot_id = (select max(snapshot_id) from dss_object_info ) and site_object_id in {Objects From Local Using above query})
+ 
